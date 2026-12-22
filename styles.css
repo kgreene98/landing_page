@@ -60,3 +60,46 @@ a {
     height: 100px;
     width: 200px;
 }
+
+
+.second-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    background-color: brown;
+}
+
+.flex-container {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    height: 200px;
+    gap: 20px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.card img {
+  display: flex;
+  width: 80px;
+  height: 80px;
+}
+
+.text {
+  width: 150px;
+  text-align: center;
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+}
