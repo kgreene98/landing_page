@@ -108,7 +108,7 @@ a {
     display: flex;
     flex-direction: column;
     background-color: grey;
-    height: 180px;
+    height: 210px;
 }
 
 .quote {
@@ -130,8 +130,8 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: peru;
-    height: 170px;
+    background-color: white;
+    height: 250px;
 }
 
 .modal {
@@ -161,4 +161,13 @@ a {
     border-color: white;
     color: white;
     align-self: center;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  background: #1F2937;
+  color: white;
 }
